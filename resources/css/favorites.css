@@ -1,0 +1,208 @@
+/* Contenedor principal de la vista de favoritos */
+.favorites-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    font-family: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  /* Estilos para los títulos */
+  .favorites-container h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: #333;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .favorites-container h2::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(90deg, #a91b1b, #ff6b6b);
+    bottom: -10px;
+    left: 20%;
+    border-radius: 2px;
+  }
+  
+  /* Contenedor de selección */
+  .selection-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+  }
+  
+  /* Select de favoritos */
+  .favorite-select {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #e1e1e1;
+    font-size: 16px;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a91b1b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 15px;
+  }
+  
+  .favorite-select:focus {
+    outline: none;
+    border-color: #a91b1b;
+    box-shadow: 0 0 0 3px rgba(169, 27, 27, 0.15);
+  }
+  
+  /* Botón guardar */
+  .save-button {
+    background: #a91b1b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(169, 27, 27, 0.2);
+  }
+  
+  .save-button:hover {
+    background: #8a1616;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(169, 27, 27, 0.25);
+  }
+  
+  .save-button:active {
+    transform: translateY(0);
+  }
+  
+  /* Separador con título */
+  .favorites-divider {
+    position: relative;
+    text-align: center;
+    margin: 2.5rem 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #e0e0e0, transparent);
+  }
+  
+  /* Estilos para las tarjetas de favoritos */
+  .favorite-card {
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    max-width: 800px;
+    min-width: 250px;
+    margin: 1.2rem auto;
+    transition: all 0.3s ease;
+    background: #ffffff;
+    border: 1px solid #f0f0f0;
+  }
+  
+  .favorite-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #a91b1b;
+  }
+  
+  .favorite-card-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+  }
+  
+  .favorite-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(169, 27, 27, 0.1);
+    border-radius: 8px;
+    color: #a91b1b;
+  }
+  
+  .favorite-card h4 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+    font-weight: 500;
+    text-align: left;
+  }
+  
+  .favorite-card a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Botón de eliminación */
+  .delete-favorite {
+    background: none;
+    border: none;
+    color: #d9534f;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .delete-favorite:hover {
+    color: #a91b1b;
+    background-color: rgba(217, 83, 79, 0.1);
+  }
+  
+  /* Animaciones */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .favorite-card {
+    animation: fadeIn 0.3s ease forwards;
+  }
+  
+  /* Estilos responsivos */
+  @media (max-width: 768px) {
+    .favorites-container {
+      padding: 1.5rem;
+    }
+    
+    .selection-container {
+      flex-direction: column;
+    }
+    
+    .favorite-select, .save-button {
+      width: 100%;
+      max-width: 100%;
+    }
+    
+    .favorite-card {
+      padding: 1rem;
+    }
+  }

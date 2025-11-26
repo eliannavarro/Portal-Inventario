@@ -1,0 +1,243 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+    gap: 2rem;
+}
+
+.custom-link {
+    color: #333; 
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    background: none;
+    border: none;
+    margin: 0;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    outline: none;
+    box-shadow: none; 
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    flex: 1 1 calc(25% - 2rem);
+    max-width: 1000px;
+    min-width: 200px;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    /* color: #ad0000; */
+}
+
+.card-image {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #550000 0%, #ad0000 35%);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 20%;
+    height: 120px;
+    margin: auto 0;
+}
+
+.card-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    box-sizing: border-box;
+    width: 80%;
+}
+
+.card-content p, 
+.card-content h4 {
+    transition: color 0.2s ease;
+}
+
+.card:hover .card-content h4 {
+    color: #a91b1b;
+}
+
+.card-body { 
+    position: relative;
+}
+
+.description {
+    margin: 0;
+}
+
+.short {
+    display: inline;    
+}
+
+.full {
+    display: none;
+}
+
+.more-text {
+    color: #a91b1b;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.card-buttons {
+    display: flex;
+    /* position: absolute; */
+    gap: 10px;
+    transition: all 0.1s ease-in;
+    /* transform: translateY(85px); */
+    opacity: 0;
+}
+
+.card:hover .card-buttons {
+    opacity: 1;
+}
+
+.card-buttons .card-links {
+    padding: 10px 20px;
+    background-color: #a91b1b; /* Color verde */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.264);
+    cursor: pointer;
+}
+
+.card-buttons .card-links:hover {
+    background-color: #550000; /* Color verde oscuro al pasar el mouse */
+}
+
+@media (max-width: 900px) {
+    body {
+        font-size: 1em;
+    }
+    .container {
+        padding: 1rem;
+        max-width: 90%;
+        width: 90vmax;
+        margin: 0 auto;
+        gap: 3rem;
+    }
+    .card {
+        flex-direction: column;
+        gap: 1em;
+        padding: 0.5rem;
+        max-width: 90%;
+        /* max-width: 600px; */
+        padding: 0.8rem;
+        /* min-width: unset; */
+    }
+    .card-image img {
+        width: auto;
+    }
+
+    .card-image {
+        width: 100%;
+        height: 120px;
+        border-radius: 8px;
+    }
+
+    .card-content {
+        width: 100%;
+    }
+
+    .card-buttons {
+        margin: 1rem 0;
+        position: relative;
+        opacity: 1;
+        display: flex;
+        gap: 10px;
+    }
+
+    .card-buttons .card-links {
+        padding: 3px;
+        background-color: #a91b1b;
+        color: #fff;
+        border-radius: 4px;
+        font-size: 14px;
+        text-align: center;
+    }
+}
+
+/* @media (max-width: 700px) {
+    .container {
+        padding: 1rem;
+        max-width: 35%;
+        margin: 0;
+        gap: 3rem;
+    }
+
+    .card {
+        flex-direction: column;
+        padding: 0.8rem;
+    }
+
+    .card-image {
+        width: 100%;
+        height: 120px;
+        border-radius: 8px;
+    }
+
+    .card-content {
+        width: 100%;
+    }
+
+    .card-buttons {
+        position: relative;
+        opacity: 1;
+        display: flex;
+        gap: 10px;
+    }
+
+    .card-buttons .card-links {
+        padding: 3px;
+        background-color: #a91b1b;
+        color: #fff;
+        border-radius: 4px;
+        font-size: 14px;
+        text-align: center;
+    }
+} */
+
+@media (min-width: 701px){
+    .description.short {
+        display: none !important;
+    }
+    
+    .description.full {
+        display: block !important;
+    }
+
+    .more-text {
+        display: none !important;
+    }
+}

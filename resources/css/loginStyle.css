@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+}
+
+.login-container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* Sección del formulario */
+.login-form-section {
+    width: 55%;
+    padding: 4rem;
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.form-header h2 {
+    color: #ad0000;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-header p {
+    color: #666;
+    font-size: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #ad0000;
+    box-shadow: 0 0 0 2px rgba(173, 0, 0, 0.2);
+}
+
+.is-invalid {
+    border-color: #ff4444;
+}
+
+.invalid-feedback {
+    color: #ff4444;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: rgba(173, 0, 0, 0.9);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-login:hover {
+    background-color: rgba(143, 0, 0, 1);
+}
+
+/* Sección de la marca con imagen de fondo */
+.login-brand-section {
+    width: 45%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    color: white;
+}
+
+/* Imagen de fondo solo para la sección de marca */
+.login-brand-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh; /* Usa 100vh en lugar de 100% */
+    background-image: url('/img/IMG_5006.jpeg');
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+/* Capa de color rojo encima de la imagen */
+.login-brand-section::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(173, 0, 0, 0.7); /* Fondo rojo con transparencia */
+    z-index: -1;
+}
+
+.login-brand-section2 {
+    display: none; /* Oculto en pantallas normales */
+}
+
+.brand-logo {
+    max-width: 70%;
+    height: auto;
+    position: relative; /* Para que quede por encima de los pseudo-elementos */
+    z-index: 1;
+}
+
+.brand-text {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    text-align: center;
+    position: relative; /* Para que quede por encima de los pseudo-elementos */
+    z-index: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+    }
+    
+    .login-form-section {
+        width: 100%;
+        padding: 2rem;
+        order: 2;
+    }
+    
+    .login-brand-section {
+        display: none;
+    }
+    
+    .login-brand-section2 {
+        display: flex;
+        width: 100%;
+        position: relative;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+        order: 1;
+    }
+    
+    /* Imagen de fondo para sección de marca en móvil */
+    .login-brand-section2::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url('/img/IMG_5006.jpeg'); /* Misma imagen */
+        background-size: cover;
+        background-position: center;
+        opacity: 0.6;
+        z-index: -2;
+    }
+    
+    /* Capa de color rojo encima de la imagen en móvil */
+    .login-brand-section2::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(173, 0, 0, 0.7);
+        z-index: -1;
+    }
+    
+    .login-brand-section2 .brand-logo {
+        max-width: 50%;
+        position: relative;
+        z-index: 1;
+    }
+}

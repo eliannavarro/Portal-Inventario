@@ -1,0 +1,131 @@
+/* Transport Documents Styles */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+h2 {
+    color: #8b0000; /* Dark red */
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #ff6666;
+    padding-bottom: 0.75rem;
+}
+
+.material-symbols-outlined-mod {
+    color: #ad0000;
+}
+
+.table-container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(139, 0, 0, 0.1);
+    overflow: hidden;
+    margin-top: 1.5rem;
+}
+
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+.requests-table thead {
+    background-color: #d10000; /* Medium red */
+    color: white;
+}
+
+.requests-table th {
+    text-align: left;
+    padding: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.requests-table tbody tr {
+    border-bottom: 1px solid #ffdddd;
+    transition: background-color 0.2s ease;
+}
+
+.requests-table tbody tr:hover {
+    background-color: #fff0f0;
+}
+
+.requests-table td {
+    padding: 0.8rem 1rem;
+    color: #333;
+}
+
+.requests-table td:first-child {
+    font-weight: 500;
+    color: #8b0000;
+}
+
+.material-symbolst {
+    color: #d10000;
+    cursor: pointer;
+    font-size: 20px;
+    margin-right: 0.75rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.material-symbolst:hover {
+    color: #ff0000;
+    transform: scale(1.15);
+}
+
+/* Make table responsive */
+@media screen and (max-width: 768px) {
+    .requests-table thead {
+        display: none;
+    }
+    
+    .requests-table, .requests-table tbody, .requests-table tr, .requests-table td {
+        display: block;
+        width: 100%;
+    }
+    
+    .requests-table tr {
+        margin-bottom: 1rem;
+        border: 1px solid #ffcccc;
+        border-radius: 6px;
+        padding: 0.5rem;
+    }
+    
+    .requests-table td {
+        text-align: right;
+        padding: 0.5rem;
+        position: relative;
+        padding-left: 50%;
+    }
+    
+    .requests-table td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0.5rem;
+        width: 45%;
+        padding-right: 0.5rem;
+        font-weight: 600;
+        text-align: left;
+        color: #8b0000;
+    }
+    
+    .requests-table td:first-child {
+        background-color: #fff0f0;
+        border-radius: 6px 6px 0 0;
+    }
+}
+
+/* Add some custom styles for the "mal trabajador" comments */
+.requests-table td:nth-child(2) {
+    color: #aa0000;
+    font-style: italic;
+}
+
+/* Style for the date column */
+.requests-table td:nth-child(3) {
+    color: #555;
+    font-weight: 500;
+}

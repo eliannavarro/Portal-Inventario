@@ -1,0 +1,195 @@
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #607d8b;
+    --background-light: #f4f6f7;
+    --text-color: #2c3e50;
+    --accent-color: #e74c3c;
+    --transition-speed: 0.3s;
+}
+
+*:focus {
+    outline: none;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    margin: 0 auto;
+    /* padding: 20px; */
+}
+
+.pagina {
+    position: relative;
+    width: 100%;
+    /* max-width: 800px; */
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.background-image {
+    display: block;
+    width: 100%;
+    height: auto;
+
+}
+
+form {
+    width: 100%;
+}
+
+.form-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100%;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+
+    /* align-items: center; */
+}
+
+.form-control-credito {
+    background-color: white;
+    border: none;
+    /* background-color: transparent;
+    border: 1px solid rgb(234, 0, 255); */
+
+
+
+    border-radius: 0;
+    padding: 0 2%;
+    margin: 0;
+    width: 100%;
+    font-size: 1vw;
+    /* width: 20%; */
+    /* max-width: 150px; */
+}
+
+.row {
+    display: flex;
+    width: 100%;
+    /* flex-wrap: wrap; */
+    /* gap: 10px; */
+}
+
+.col {
+    display: flex;
+    /* flex: 1; */
+    /* min-width: 120px; */
+}
+
+input:-webkit-autofill {
+    transition: background-color 600s ease-in-out !important;
+    color: black !important;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    height: 50%;
+    /* width: 6%; */
+    font-size: 1vw;
+    border: 1px solid #6b6b6b;
+    outline: none;
+    cursor: pointer;
+    position: relative;
+    /* Necesario para el checkmark */
+    background-color: white;
+    /* Fondo inicial */
+    transition: all 0.3s ease;
+    /* Transición suave */
+}
+
+input[type="checkbox"]:checked {
+    /* border-color: #0056b3; */
+}
+
+input[type="checkbox"]:checked::after {
+    content: 'X' ;
+    background-color: transparent;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 100%;
+    width: 100%;
+    font-weight: bold;
+    /* Color del checkmark */
+    transform: translate(-50%, -50%);
+    /* Color del checkmark */
+    font-size: 1vw;
+    /* Tamaño del checkmark */
+    line-height: 1;
+    /* Asegura alineación precisa */
+}
+
+input[type="checkbox"]:hover {
+    border-color: #0056b3;
+    /* Cambiar el color del borde al pasar el ratón */
+}
+
+.input-field {
+    padding-right: 20px; /* Espacio para el asterisco */
+  }
+
+
+  .asterisk::before {
+    content: " *";
+    color: red;
+    margin-right: 5px;
+    display: inline;
+}
+
+.asterisk {
+    position: relative;
+}
+
+.asterisk input {
+    margin-left: 20px; /* Opcional, para separar el input del asterisco */
+}
+
+
+
+@media (max-width: 768px) {
+    .form-control-credito {
+        width: 100%;
+        font-size: 0.9vw;
+    }
+
+    input[type="checkbox"] {
+        height: 7px;
+        width: 7px;
+        margin-top: 3.2%;
+        font-size: 1.1vw;
+    }
+}
+
+@media (max-width: 480px) {
+    .pagina {
+        width: 100%;
+        aspect-ratio: auto;
+        /* Permite que se ajuste completamente */
+    }
+
+    .form-control-credito {
+        width: 100%;
+        font-size: 1.2vw;
+    }
+
+    input[type="checkbox"] {
+        height: 5px;
+        width: 5px;
+        margin-top: 3.2%;
+        font-size: 1vw;
+    }
+}

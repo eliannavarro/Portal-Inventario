@@ -1,0 +1,138 @@
+/* Document Upload Form Styles */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+h2 {
+    color: #8b0000; /* Dark red */
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #ff6666;
+    padding-bottom: 0.75rem;
+}
+
+p strong {
+    color: #8b0000;
+    font-weight: 600;
+}
+
+.form-label {
+    color: #8b0000;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.form-control {
+    border: 1px solid #ffcccc;
+    border-radius: 6px;
+    padding: 0.75rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #d10000;
+    box-shadow: 0 0 0 0.2rem rgba(209, 0, 0, 0.25);
+    outline: none;
+}
+
+textarea.form-control {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input[type="file"].form-control {
+    padding: 0.5rem;
+    line-height: 1.5;
+}
+
+input[type="file"].form-control::file-selector-button {
+    border: none;
+    padding: 4px;
+    border-radius: 4px;
+    background-color: #d10000;
+    color: white;
+    margin-right: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+input[type="file"].form-control::file-selector-button:hover {
+    background-color: #ff0000;
+}
+
+.btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-success {
+    background-color: #d10000;
+    color: white;
+    box-shadow: 0 2px 4px rgba(209, 0, 0, 0.2);
+}
+
+.btn-success:hover {
+    background-color: #ff0000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(209, 0, 0, 0.3);
+}
+
+.btn-secondary {
+    background-color: #777;
+    color: white;
+    margin-left: 0.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary:hover {
+    background-color: #999;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.alert {
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.alert-success {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+}
+
+.btn-close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    line-height: 1;
+    color: #721c24;
+    cursor: pointer;
+}
+
+.mb-3 {
+    margin-bottom: 1.5rem;
+}
+
+/* Add a card-like container for the form */
+form {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(139, 0, 0, 0.1);
+    margin-top: 1.5rem;
+}
+

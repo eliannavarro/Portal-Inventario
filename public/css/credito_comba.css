@@ -1,0 +1,73 @@
+:root {
+    /* Modern Color Palette */
+    --primary-color: #2c3e50;
+    --secondary-color: #607d8b;
+    --background-light: #f4f6f7;
+    --text-color: #2c3e50;
+    --accent-color: #e74c3c;
+    --transition-speed: 0.3s;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--background-light);
+    color: var(--text-color);
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.pagina {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.formulario {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.row {
+
+    display: flex;
+
+
+}
+
+.col {
+
+}
+
+.form-control {
+    background-color: #000;
+    border-radius: 0;
+    border: 1px solid aqua;
+    padding: 0;
+    position: absolute;
+    width: 20%;
+    max-width: 150px;
+
+}

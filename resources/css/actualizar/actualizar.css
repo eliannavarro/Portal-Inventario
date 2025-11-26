@@ -1,0 +1,9 @@
+.form-section#admin-message {
+    border-radius: 15px;
+    padding: .5rem;
+    box-shadow:  -5px 10px rgba(129, 129, 129, 0.226);
+}
+
+.form-section+.form-section {
+    margin-top: 2rem;
+}

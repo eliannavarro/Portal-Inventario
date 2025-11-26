@@ -1,0 +1,289 @@
+/*ESTILOS DEL COMPONENTE DE NOTIFICACIONES*/
+
+.notification-card {
+  /* width: 330px;
+  height: 80px; */
+  box-sizing: border-box;
+  padding: 10px 15px 10px;
+  /* background-color: #c53030; */
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 15px;
+  z-index: 1001;
+  border-radius: 3%;
+  transition: 0.3s;
+}
+
+.notification-card:hover {
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  transform: translateY(-5px);
+}
+
+.wave {
+  position: absolute;
+  transform: rotate(90deg);
+  left: -34px;
+  top: -70px;
+  width: 80px;
+  /* height: 250px; */
+  /* fill: #0000003a; */
+}
+.icon-container {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: #0000; */
+  border-radius: 50%;
+  margin-left: 8px;
+}
+.icon {
+  width: 0px;
+  height: 0px;
+  /* color: #ff0000; */
+}
+.message-text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  flex-grow: 1;
+}
+.message-text,
+.sub-text {
+  margin: 0;
+}
+.message-text {
+  /* color: #fe0000; */
+  font-size: 13px;
+  font-weight: 700;
+}
+.sub-text {
+  font-size: 14px;
+  color: #555;
+}
+.cross-icon {
+  width: 18px;
+  height: 18px;
+  color: #555;
+}
+
+.notification-item{
+  cursor: pointer;
+  border-radius: 3%;
+  border: 1px solid rgba(212, 186, 186, 0.24);
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+.notification-item:hover{
+  transform: translateY(-5px);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+/* ESTILOS PARA EL BOTÓN DE NOTIFICACIONES Y EL CONTENEDOR DE LAS NOTIFICACIONES */
+
+#notification-btn {
+  position: absolute;
+  right: 75px;  /* Ajusta la distancia desde la derecha */
+  top: 15px;    /* Ajusta la distancia desde arriba */
+  color: white;
+  font-size: 30px;
+  margin: 0;
+  cursor: pointer;
+  user-select: none;
+}
+
+
+#notification-btn:active {
+  transform: scale(0.9);
+}
+
+.notification-container {
+  display: none;
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  width: 300px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  padding: 10px;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+ 
+.notification-container.show {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.notification-selection {
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 2px solid #ad0000;
+  padding-bottom: 5px;
+}
+
+.option {
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: background 0.3s ease-in-out;
+  border-radius: 5px;
+}
+
+.active-option {
+  font-weight: bold;
+  color: #ad0000;
+}
+
+.option:hover{
+  background-color: #bd646459;
+  cursor: pointer;
+  
+  transform:  translateY(-1px);
+}
+.active-option{
+  background-color: #ad000063 !important;
+}
+
+
+
+
+
+/* Estilo de la barra de desplazamiento */
+.notification-container::-webkit-scrollbar {
+  margin-right: 10px;
+  width: 8px; /* Ancho de la barra */
+}
+
+/* Estilo del "track" (fondo de la barra) */
+.notification-container::-webkit-scrollbar-track {
+  background-color: rgb(235, 233, 233);
+  border-radius: 4px; /* Bordes redondeados */
+}
+
+/* Estilo del "thumb" (la parte que se mueve) */
+.notification-container::-webkit-scrollbar-thumb {
+  background: #cccaca; /* Color de la barra */
+  border-radius: 4px; /* Bordes redondeados */
+}
+
+/* Efecto al pasar el mouse sobre el thumb */
+.notification-container::-webkit-scrollbar-thumb:hover {
+  background: #bd36368f;
+}
+.show{
+  display: none;
+}
+.unshow{
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-100px); 
+  display:none;
+}
+.show2{
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0px); 
+  display: block;
+}
+
+
+
+
+.notifications-empty{
+  margin-top: 50%;
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+  color: #949393;
+}
+
+
+.notification-pending {
+  background-color: rgba(255, 235, 209, 0.4);
+  color: #e65218;
+}
+
+.notification-approved {
+  background-color: rgb(226, 247, 232, 0.4);
+  color: #15803d;
+}
+
+.notification-rejected {
+  background-color: rgb(255, 204, 204, 0.4);
+  color: #b91c1c;
+}
+.notification-incomplete {
+  background-color: rgba(216, 247, 212, 0.4);
+  color: #2a67f7;
+}
+.documento {
+  background-color: rgba(216, 247, 212, 0.4);
+  color: #414244;
+}
+.time{
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  bottom: 0px;
+  margin-left: 65px;
+  margin-top: 5px;
+  color: rgb(41, 51, 51);
+}
+
+
+/* BEFORE */
+
+.notification-pending-before::before {
+  content: "⌛";
+  font-size: 30px;
+  position: absolute;
+  top: 30%;
+  left: 10px;
+  z-index: -1;
+}
+
+.notification-approved-before::before {
+  content: "✔";
+  font-size: 30px;
+  position: absolute;
+  top: 30%;
+  left: 20px;
+  z-index: -1;
+}
+
+.notification-rejected-before::before {
+  content: "❌";
+  font-size: 28px;
+  position: absolute;
+  top: 30%;
+  left: 10px;
+  z-index: -1;
+}
+.notification-incomplete-before::before {
+  content: "⚠";
+  color: #2a67f7;
+  font-size: 30px;
+  position: absolute;
+  top: 25%;
+  left: 20px;
+  z-index: -1;
+}
+
+.documento-before::before {
+  content: "📄";
+  font-size: 30px;
+  position: absolute;
+  top: 30%;
+  left: 10px;
+  z-index: -1;
+}
+

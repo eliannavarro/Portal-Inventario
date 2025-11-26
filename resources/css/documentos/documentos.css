@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: poppins, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* h2 {
+    color: #333;
+    font-size: 1.875rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #ad0000;
+    font-weight: 700;
+    text-align: center;
+} */
+
+/* .notification-section {
+    margin-bottom: 2rem;
+} */
+
+
+.loan-request-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.file-input-wrapper {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.file-input {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.file-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 2px dashed #e2e8f0;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    font-weight: 500;
+    color: #4a5568;
+    width: 100%;
+}
+
+.file-label:hover {
+    background-color: #f1f5f9;
+    border-color: #ad0000;
+    color: #ad0000;
+}
+
+.file-label .material-symbols-outlined {
+    font-size: 1.5rem;
+    color: #ad0000;
+}
+
+.file-name {
+    font-size: 1rem;
+    color: #555;
+    margin-left: 10px;
+    font-style: italic;
+}
+
+.button-group {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#comentario-section{
+    color: #ad0000;
+    border-top: 2px solid #ad0000;
+    padding-top: 0.625rem;
+    margin-top: 1.75rem;
+    padding-bottom: 0.625rem;
+    margin-bottom: 1.10rem;
+    font-weight: 700;
+}
+/* --------------------------------- ESTILOS PARA LA TABLA -------------------------------------- */
+
+/* .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+} */
+
+/* .container h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+} */
+
+.form-group {
+    width: 100%;
+}
+
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1rem;
+}
+
+.requests-table th {
+    background-color: #f8fafc;
+    color: #4a5568;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.requests-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+    border-top: 1px solid #e2e8f0;
+    color: #4a5568;
+    text-align: center;
+}
+
+.requests-table tr:hover {
+    background-color: #f8fafc;
+}
+
+.request-status {
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.status-pending {
+    background-color: #ffffed;
+    color: #e65218;
+}
+
+.status-approved {
+    background-color: #f0fdf4;
+    color: #15803d;
+}
+
+.status-rejected {
+    background-color: #fef2f2;
+    color: #b91c1c;
+}
+
+/* .btn-primary {
+    background-color: #ad0000;
+    color: white;
+    border: none;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+    font-weight: 500;
+} */
+
+
+/* .btn-primary:hover {
+    background-color: #900000;
+} */
+
+@media (max-width: 700px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    .button-group {
+        justify-content: center;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+}

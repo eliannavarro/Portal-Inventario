@@ -1,0 +1,259 @@
+/* Bloquear el scroll de la página principal */
+body.lock-scroll {
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+}
+
+/* Estilos para la vista de tabla de solicitudes */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: .3rem 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+    border-color: #ad0000;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 2rem;
+}
+
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    font-size: 1rem;
+}
+
+.requests-table th {
+    background-color: #f8fafc;
+    color: #4a5568;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 2px solid #ad0000;
+}
+
+.requests-table #comentarios {
+    width: 12rem;
+}
+
+.requests-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+    color: #4a5568;
+    text-align: center;
+}
+
+.requests-table tr:hover {
+    background-color: #f8fafc;
+}
+
+.request-status {
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+#botones {
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.btn-primary {
+    padding: 0;
+    height: 2.1em;
+    width: 5em;
+}
+
+.btn-primary#editar {
+    transform: translateY(3px);
+    width: 2em;
+}
+.svg {
+    margin-top: 5px;
+    padding: 0;
+    width: 20px;
+    fill: rgb(255, 255, 255);
+}
+
+/* Estilos para el modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo oscuro semi-transparente */
+    display: none; /* Oculto por defecto */
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto; /* Permite desplazarse si el contenido es largo */
+}
+
+.modal-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.modal-h3 {
+    font-size: 1.5rem;
+    color: #ad0000;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+}
+
+.modal-body {
+    padding: 10px 0;
+}
+
+.modal-body p {
+    margin-bottom: 10px;
+}
+
+.file-text {
+    color: #004da0;
+    font-weight: 600;
+    text-decoration: none;
+}
+.file-link {
+    color: #ad0000;
+    text-decoration: none;
+}
+
+/* Estilos generales para la paginación */
+.pagination-links {
+    display: flex;
+    justify-content: center; /* Centra los enlaces horizontalmente */
+    margin-top: 20px; /* Espacio entre la tabla y la paginación */
+}
+
+.pagination-links nav {
+    display: flex;
+    align-items: center; /* Alinea verticalmente los elementos */
+    gap: 5px; /* Espaciado entre los botones */
+}
+
+.pagination-links .page-item {
+    display: inline-flex; /* Asegura que los elementos estén en línea */
+}
+
+.pagination-links .page-link {
+    padding: 8px 12px; /* Espaciado interno */
+    border: 1px solid #ddd; /* Borde delgado */
+    border-radius: 4px; /* Bordes redondeados */
+    text-decoration: none; /* Quita subrayado */
+    color: #333; /* Color del texto */
+    background-color: white; /* Fondo blanco */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Transición suave */
+    font-size: 16px; /* Tamaño de fuente */
+    cursor: pointer; /* Indica que es clickeable */
+}
+
+.pagination-links .page-item.active .page-link {
+    background-color: #d32f2f; /* Rojo oscuro para el elemento activo */
+    color: white; /* Texto blanco */
+    border-color: #d32f2f; /* Borde rojo oscuro */
+}
+
+.pagination-links .page-link:hover {
+    background-color: #ef5350; /* Rojo claro al pasar el mouse */
+    color: white; /* Texto blanco */
+}
+
+.pagination-links .page-item.disabled .page-link {
+    color: #aaa; /* Gris para elementos deshabilitados */
+    pointer-events: none; /* Desactiva clics */
+    background-color: #f9f9f9; /* Fondo gris claro */
+    border-color: #ddd; /* Borde gris */
+}
+
+/* Responsive Table Layout for Mobile */
+@media (max-width: 771px) {
+    .requests-table thead {
+        display: none;
+    }
+
+    .requests-table,
+    .requests-table tbody,
+    .requests-table tr,
+    .requests-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .requests-table tr {
+        margin-bottom: 1rem;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    .requests-table td {
+        text-align: right;
+        border-bottom: none;
+        position: relative;
+        padding: 0.75rem 1rem;
+    }
+
+    .requests-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 1rem;
+        font-weight: 600;
+        color: #4a5568;
+    }
+
+    .requests-table td:last-child {
+        border-bottom: none;
+    }
+
+    .requests-table td .btn-primary {
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    #botones {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .btn-primary#editar {
+        transform: translateY(-3px);
+        width: 100%;
+    }
+}

@@ -1,0 +1,200 @@
+/* Similar to the example view's container style */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+/* .container h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+} */
+
+
+/* .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #4a5568;
+    font-weight: 500;
+    font-size: 1rem;
+} */
+
+/* 
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    color: #4a5568;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+} */
+
+/* .form-select {
+    height: 4rem;
+    padding: 0 1rem;
+} */
+
+.form-select:focus, .form-control:focus {
+    outline: none;
+    border-color: #ad0000;
+    box-shadow: 0 0 0 3px rgba(173, 0, 0, 0.1);
+}
+
+
+/* File input specific styles */
+.form-control[type="file"] {
+    padding: 0.5rem;
+    border: 2px dashed #e2e8f0;
+}
+
+.form-control[type="file"]:hover {
+    border-color: #ad0000;
+}
+
+.requirements-section {
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid #e2e8f0;
+}
+
+.requirements-section h3 {
+    color: #ad0000;
+    border-bottom: 2px solid #ad0000;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.requirements-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.requirement-category h4 {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.requirement-category ul {
+    list-style-type: disc;
+    padding-left: 2rem;
+    color: #4a5568;
+}
+
+.requirement-category ul li {
+    margin-bottom: 0.25rem;
+}
+
+h4 {
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.h4-archivos {
+    color: #ad0000;
+    border-bottom: 2px solid #ad0000;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.file-input-wrapper {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.file-input {
+    display: none; /* Ocultar el input real */
+}
+
+.file-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border: 2px dashed #e2e8f0;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    font-weight: 500;
+    color: #4a5568;
+    width: 100%;
+}
+
+.file-label:hover {
+    background-color: #f1f5f9;
+    border-color: #ad0000;
+    color: #ad0000;
+}
+
+.file-label .material-symbols-outlined {
+    font-size: 1.5rem;
+    color: #ad0000;
+}
+
+.file-input-wrapper {
+    margin-bottom: 10px;
+    align-items: center;
+    gap: 10px;
+}
+
+.file-name {
+    font-size: 1rem;
+    color: #555;
+    margin-left: 10px;
+    font-style: italic;
+}
+
+
+@media (max-width: 700px) {
+    .container{
+        margin: 0;
+        width: 100%;
+
+    }
+    .container h2{
+        font-size: 20px;
+    }
+
+    .requirements-section {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    
+    .requirements-section h3 {
+        font-size: 19px;
+    }
+    
+    .requirements-list {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1.1rem;
+        padding: 1rem;
+    }
+    .requirement-category{
+        border: 1px solid rgba(214, 18, 18, 0.3);
+        border-radius: 20px;
+        padding: 10px;
+    }
+    .form-select{
+        font-size: 15px;
+    }
+}

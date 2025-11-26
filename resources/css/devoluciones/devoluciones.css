@@ -1,0 +1,420 @@
+/* Estilos del filtro */
+.filter-form {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 0 auto 1rem ;
+}
+
+.filter-form .form-group {
+    flex: 1;
+    min-width: 150px;
+    margin-bottom: 0;
+}
+
+.filter-form input {
+    border: 1px solid #ced4da;
+    background-color: #fff;
+    font-size: 1rem;
+    transition: 0.3s ease-in-out;
+    padding: 5px;
+    font-size: 16px;
+}
+
+.filter-form input:focus {
+    border-color: #a72828; /* Resalta en verde al enfocar */
+    outline: none;
+    box-shadow: 0 0 5px rgba(180, 49, 49, 0.5);
+}
+
+.filter-form button {
+    margin: 0 auto;
+}
+
+.filter-form button:hover {
+    background-color: #a72881; /* Verde más oscuro al pasar el mouse */
+}
+
+.form-group {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    width: 200px;
+}
+
+.btn:hover {
+    background-color: #ff9797;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px hsl(0, 100%, 70%);
+}
+
+.btn-success {
+    background-color: #B10000;
+    border-color: #B10000;
+}
+
+.btn-success:hover {
+    background-color: #8B0000;
+    border-color: #8B0000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos de la tabla */
+.table-container {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table thead th {
+    background-color: #B10000;
+    color: white;
+    padding: 1rem;
+    font-weight: 600;
+    text-align: center;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.table td {
+    padding: 12px 15px;
+    border-top: 1px solid #e9ecef;
+    vertical-align: middle;
+}
+
+/* Estilos para la lista de productos */
+.table ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.table li {
+    margin-bottom: 5px;
+}
+
+/* Estilos para el botón de acciones */
+.btn-sm {
+    padding: 5px 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-sm .material-icons {
+    font-size: 18px;
+    margin-right: 2px;
+}
+
+/* Estilos para iconos de acción */
+.btn-danger, .btn-delete {
+    background-color: #B10000;
+    border-color: #B10000;
+    color: white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.btn-danger:hover, .btn-delete:hover {
+    background-color: #8B0000;
+    transform: scale(1.1);
+}
+
+.btn-edit {
+    background-color: #f8f9fa;
+    border-color: #ced4da;
+    color: #495057;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.btn-edit:hover {
+    background-color: #e9ecef;
+    transform: scale(1.1);
+}
+
+/* Estilos para badges */
+.badge {
+    display: inline-block;
+    padding: 6px 10px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 4px;
+}
+
+.bg-info {
+    background-color: #B10000 !important;
+}
+
+/* Estilos para layout de flex */
+.d-flex {
+    display: flex !important;
+}
+
+.justify-content-between {
+    justify-content: space-between !important;
+}
+
+.align-items-center {
+    align-items: center !important;
+}
+
+/* Estilos para filtros */
+.filtro-container {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.filtro-container input, .filtro-container select {
+    height: 38px;
+}
+
+/* Botón de filtrar */
+.btn-filtrar {
+    background-color: #B10000;
+    color: white;
+    font-weight: 500;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-filtrar:hover {
+    background-color: #8B0000;
+}
+
+/* Estilos para inputs específicos */
+input[type="number"] {
+    text-align: center;
+    max-width: 80px;
+}
+
+select.form-control {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 16px;
+    padding-right: 32px;
+}
+
+/* Estilos para mensajes de no hay resultados */
+.mt-3, .no-resultados {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+}
+
+/* Grid para filas y columnas */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+
+.col-md-3, .col-md-4, .col-md-6, .col-md-12 {
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+@media (min-width: 768px) {
+    .col-md-3 {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+    
+    .col-md-4 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+    
+    .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* Responsive design - Tablets y dispositivos más pequeños */
+@media (max-width: 992px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .d-flex {
+        flex-wrap: wrap;
+    }
+    
+    .d-flex > * {
+        margin-bottom: 10px;
+    }
+}
+
+/* Responsive design - Móviles */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .form-control {
+        font-size: 16px; /* Previene el zoom en iOS */
+    }
+    
+    .col-md-3, .col-md-4, .col-md-6, .col-md-12 {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+    
+    .d-flex {
+        flex-direction: column;
+    }
+    
+    .d-flex > div, .d-flex > a {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    /* Responsive para botones en línea */
+    .d-flex .btn {
+        width: 100%;
+        margin-right: 0;
+    }
+    
+    /* Tablas responsivas */
+    .table-responsive {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    /* Transformación de tablas para móviles */
+    .table-mobile {
+        display: block;
+    }
+    
+    .table-mobile thead {
+        display: none;
+    }
+    
+    .table-mobile tbody, .table-mobile tr, .table-mobile td {
+        display: block;
+        width: 100%;
+    }
+    
+    .table-mobile tr {
+        margin-bottom: 15px;
+        border: 1px solid #e9ecef;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    }
+    
+    .table-mobile td {
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+        border-bottom: 1px solid #e9ecef;
+        min-height: 40px;
+    }
+    
+    .table-mobile td:last-child {
+        border-bottom: none;
+    }
+    
+    .table-mobile td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 45%;
+        font-weight: bold;
+        text-align: left;
+    }
+    
+    /* Ajuste para botones en tablas responsivas */
+    .table-mobile td:last-child {
+        text-align: center;
+        padding-left: 12px;
+    }
+    
+    .table-mobile td:last-child::before {
+        display: none;
+    }
+    
+    /* Estilos para controles de formulario en móvil */
+    .form-control, select.form-control {
+        font-size: 16px; /* Previene zoom en iOS */
+    }
+    
+    /* Ajuste para botones de acción en móvil */
+    .btn-edit, .btn-danger, .btn-delete {
+        margin: 5px;
+    }
+}
+
+/* Helpers para tablas responsivas */
+.table td[data-label] {
+    position: relative;
+}
+
+/* Añadir estilos específicos para tablas con diferentes estructuras */
+@media (max-width: 650px) {
+    .filter-form {
+        flex-direction: column;
+    }
+
+    /* .filter-form input {
+        padding: .5rem;
+    } */
+
+    .filter-form .form-group {
+        margin-bottom: 1rem;
+    }
+
+    .filter-form .btn {
+        width: 100%;
+    }
+}
